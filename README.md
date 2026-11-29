@@ -36,11 +36,9 @@ Explore my repositories as an interactive map — every repo as a disc, grouped 
 
 ### 📊 Engineering Metrics
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=MuhammadRaffiAlfarizi&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MuhammadRaffiAlfarizi&layout=compact&theme=tokyonight" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=MuhammadRaffiAlfarizi&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRaffiAlfarizi&layout=compact&theme=tokyonight" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadRaffiAlfarizi&theme=tokyonight" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRaffiAlfarizi&bg_color=102216&color=11d452&line=11d452&point=11d452&area=true&hide_border=true" alt="Activity Graph" />
 
 <img src="https://komarev.com/ghpvc/?username=MuhammadRaffiAlfarizi&color=11d452&style=for-the-badge" alt="Visitor Badge" />
