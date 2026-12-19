@@ -2,13 +2,16 @@
 
 <a href="https://instagram.com/raflfarizi7"><img width="25%" src="./profile/link0.svg" alt="Instagram"></a><a href="https://linkedin.com/in/muhammad-raffi-alfarizi-5398472ba"><img width="25%" src="./profile/link1.svg" alt="LinkedIn"></a><a href="mailto:arrff84@gmail.com"><img width="25%" src="./profile/link2.svg" alt="Email"></a><a href="https://github.com/MuhammadRaffiAlfarizi?tab=repositories"><img width="25%" src="./profile/link3.svg" alt="All repositories"></a>
 
+<!-- automatic:start -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/projects-dark.svg"><img width="100%" src="./profile/projects.svg" alt="Featured projects"></picture><br>
-<a href="https://github.com/MuhammadRaffiAlfarizi/haven-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track0-dark.svg"><img width="100%" src="./profile/track0.svg" alt="HAVEN — Report sexual violence on campus"></picture></a><br>
-<a href="https://github.com/MuhammadRaffiAlfarizi/esport-management-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track1-dark.svg"><img width="100%" src="./profile/track1.svg" alt="ArenaApp — Manage esports tournaments"></picture></a><br>
-<a href="https://github.com/MuhammadRaffiAlfarizi/lost-and-found-kampus"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track4-dark.svg"><img width="100%" src="./profile/track4.svg" alt="Lost and Found Kampus — Browse campus lost-and-found listings"></picture></a><br>
-<a href="https://evoluteur.github.io/repo-atlas/?u=MuhammadRaffiAlfarizi"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track5-dark.svg"><img width="100%" src="./profile/track5.svg" alt="Project Map — Explore my repositories by topic"></picture></a>
+<a href="https://github.com/MuhammadRaffiAlfarizi/lost-and-found-kampus"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track0-dark.svg"><img width="100%" src="./profile/track0.svg" alt="Lost and Found Kampus — Browse lost-and-found listings"></picture></a><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/haven-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track1-dark.svg"><img width="100%" src="./profile/track1.svg" alt="HAVEN — Report sexual violence on campus"></picture></a><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/esport-management-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track2-dark.svg"><img width="100%" src="./profile/track2.svg" alt="ArenaApp — Manage esports tournaments"></picture></a><br>
+<a href="https://evoluteur.github.io/repo-atlas/?u=MuhammadRaffiAlfarizi"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track3-dark.svg"><img width="100%" src="./profile/track3.svg" alt="Project Map — Explore my repositories by topic"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg"><img width="100%" src="./profile/stack.svg" alt="Tech stack — PHP, JavaScript, MySQL, Java, Python, C and C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg"><img width="100%" src="./profile/stack.svg" alt="Primary languages — Python, PHP, Java, JavaScript, TypeScript"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/activity-dark.svg"><img width="100%" src="./profile/activity.svg" alt="GitHub activity"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MuhammadRaffiAlfarizi&background=00000000&ring=D4FA65&fire=D4FA65&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FA65&sideLabels=D4FA65&dates=FFFFFF&hide_border=true&card_width=800&card_height=175&stroke=6459FF"><img width="100%" src="https://streak-stats.demolab.com/?user=MuhammadRaffiAlfarizi&background=00000000&ring=4844f6&fire=4844f6&currStreakNum=22272e&sideNums=22272e&currStreakLabel=4844f6&sideLabels=4844f6&dates=22272e&hide_border=true&card_width=800&card_height=175&stroke=6459FF" alt="Current and longest contribution streaks"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/summary-dark.svg"><img width="100%" src="./profile/summary.svg" alt="21 Public repos, 0 Stars, 5 Followers — Latest push  /  lost-and-found-kampus  /  2026-12-03"></picture>
+<!-- automatic:end -->
+
