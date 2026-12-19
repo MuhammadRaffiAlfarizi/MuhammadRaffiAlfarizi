@@ -1,25 +1,16 @@
-![Muhammad Raffi Alfarizi, web developer and Informatics student at Universitas Jenderal Soedirman in Purbalingga, Indonesia](./raffi.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cover-dark.svg"><img width="100%" src="./profile/cover.svg" alt="Muhammad Raffi Alfarizi — Web developer and Informatics student at Universitas Jenderal Soedirman, Purbalingga, Indonesia"></picture>
 
-I build web apps for campus life, from finding a room near campus to reporting a lost item.
+<a href="https://instagram.com/raflfarizi7"><img width="25%" src="./profile/link0.svg" alt="Instagram"></a><a href="https://linkedin.com/in/muhammad-raffi-alfarizi-5398472ba"><img width="25%" src="./profile/link1.svg" alt="LinkedIn"></a><a href="mailto:arrff84@gmail.com"><img width="25%" src="./profile/link2.svg" alt="Email"></a><a href="https://github.com/MuhammadRaffiAlfarizi?tab=repositories"><img width="25%" src="./profile/link3.svg" alt="All repositories"></a>
 
-[LinkedIn](https://linkedin.com/in/muhammad-raffi-alfarizi-5398472ba) · [Email](mailto:arrff84@gmail.com) · [Instagram](https://instagram.com/raflfarizi7) · [All repositories](https://github.com/MuhammadRaffiAlfarizi?tab=repositories)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/projects-dark.svg"><img width="100%" src="./profile/projects.svg" alt="Featured projects"></picture><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/haven-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track0-dark.svg"><img width="100%" src="./profile/track0.svg" alt="HAVEN — Report sexual violence on campus"></picture></a><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/esport-management-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track1-dark.svg"><img width="100%" src="./profile/track1.svg" alt="ArenaApp — Manage esports tournaments"></picture></a><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/TemuKost-MiniProject"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track2-dark.svg"><img width="100%" src="./profile/track2.svg" alt="TemuKost — Find a room near campus"></picture></a><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/Gotemu-MiniProject"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track3-dark.svg"><img width="100%" src="./profile/track3.svg" alt="Gotemu — Report a missing item"></picture></a><br>
+<a href="https://github.com/MuhammadRaffiAlfarizi/lost-and-found-kampus"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track4-dark.svg"><img width="100%" src="./profile/track4.svg" alt="Lost and Found Kampus — Browse campus lost-and-found listings"></picture></a><br>
+<a href="https://evoluteur.github.io/repo-atlas/?u=MuhammadRaffiAlfarizi"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/track5-dark.svg"><img width="100%" src="./profile/track5.svg" alt="Project Map — Explore my repositories by topic"></picture></a>
 
-## Featured projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg"><img width="100%" src="./profile/stack.svg" alt="Tech stack — PHP, JavaScript, MySQL, Java, Python, C and C++"></picture>
 
-<a href="https://github.com/MuhammadRaffiAlfarizi/haven-app"><img width="49%" src="./profile/1.png" alt="HAVEN — Report sexual violence on campus"></a>
-<a href="https://github.com/MuhammadRaffiAlfarizi/esport-management-app"><img width="49%" src="./profile/2.png" alt="ArenaApp — Manage esports tournaments"></a>
-
-<a href="https://github.com/MuhammadRaffiAlfarizi/TemuKost-MiniProject"><img width="49%" src="./profile/3.png" alt="TemuKost — Find a room near campus"></a>
-<a href="https://github.com/MuhammadRaffiAlfarizi/Gotemu-MiniProject"><img width="49%" src="./profile/4.png" alt="Gotemu — Report a missing item"></a>
-
-<a href="https://github.com/MuhammadRaffiAlfarizi/lost-and-found-kampus"><img width="49%" src="./profile/5.png" alt="Lost and Found Kampus — Browse campus lost-and-found listings"></a>
-<a href="https://evoluteur.github.io/repo-atlas/?u=MuhammadRaffiAlfarizi"><img width="49%" src="./profile/6.png" alt="Project Map — Explore my repositories by topic"></a>
-
-## Tech stack
-
-![Web and database — PHP, JavaScript, MySQL. Other languages — Java, Python, C, C++.](./profile/stack.png)
-
-## GitHub activity
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MuhammadRaffiAlfarizi&show_icons=true&bg_color=4844f6&title_color=d4fa65&text_color=ffffff&icon_color=d4fa65&hide_border=true" alt="GitHub contributions and repository statistics">
-<img width="50%" src="https://streak-stats.demolab.com/?user=MuhammadRaffiAlfarizi&background=4844F6&ring=D4FA65&fire=D4FA65&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FA65&sideLabels=D4FA65&dates=FFFFFF&hide_border=true" alt="Current and longest contribution streaks">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/activity-dark.svg"><img width="100%" src="./profile/activity.svg" alt="GitHub activity"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MuhammadRaffiAlfarizi&show_icons=true&bg_color=00000000&title_color=d4fa65&text_color=ffffff&icon_color=d4fa65&hide_border=true"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=MuhammadRaffiAlfarizi&show_icons=true&bg_color=00000000&title_color=4844f6&text_color=22272e&icon_color=4844f6&hide_border=true" alt="GitHub contributions and repository statistics"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MuhammadRaffiAlfarizi&background=00000000&ring=D4FA65&fire=D4FA65&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FA65&sideLabels=D4FA65&dates=FFFFFF&hide_border=true"><img width="50%" src="https://streak-stats.demolab.com/?user=MuhammadRaffiAlfarizi&background=00000000&ring=4844f6&fire=4844f6&currStreakNum=22272e&sideNums=22272e&currStreakLabel=4844f6&sideLabels=4844f6&dates=22272e&hide_border=true" alt="Current and longest contribution streaks"></picture>
