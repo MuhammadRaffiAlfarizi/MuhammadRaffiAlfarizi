@@ -12,6 +12,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg"><img width="100%" src="./profile/stack.svg" alt="Primary languages — Python, PHP, Java, JavaScript, TypeScript"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/activity-dark.svg"><img width="100%" src="./profile/activity.svg" alt="GitHub activity"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/summary-dark.svg"><img width="100%" src="./profile/summary.svg" alt="21 Public repos, 0 Stars, 5 Followers — Latest push  /  lost-and-found-kampus  /  2026-12-03"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/summary-dark.svg"><img width="100%" src="./profile/summary.svg" alt="21 Public repos, 0 Stars, 5 Followers, 72 Commits · 1y, 92 Contributions · 1y — Latest push  /  lost-and-found-kampus  /  2026-12-03"></picture>
 <!-- automatic:end -->
 
