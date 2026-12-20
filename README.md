@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cover-dark.svg"><img width="100%" src="./profile/cover.svg" alt="Muhammad Raffi Alfarizi — Web developer and Informatics student at Universitas Jenderal Soedirman, Purbalingga, Indonesia"></picture>
 
-<p align="center"><a href="https://instagram.com/raflfarizi7"><img width="136" src="./profile/link0.svg" alt="Instagram"></a><a href="https://linkedin.com/in/muhammad-raffi-alfarizi-5398472ba"><img width="136" src="./profile/link1.svg" alt="LinkedIn"></a><a href="mailto:arrff84@gmail.com"><img width="136" src="./profile/link2.svg" alt="Email"></a><a href="https://github.com/MuhammadRaffiAlfarizi?tab=repositories"><img width="136" src="./profile/link3.svg" alt="All repositories"></a></p>
+<a href="https://instagram.com/raflfarizi7"><img width="25%" src="./profile/link0.svg" alt="Instagram"></a><a href="https://linkedin.com/in/muhammad-raffi-alfarizi-5398472ba"><img width="25%" src="./profile/link1.svg" alt="LinkedIn"></a><a href="mailto:arrff84@gmail.com"><img width="25%" src="./profile/link2.svg" alt="Email"></a><a href="https://github.com/MuhammadRaffiAlfarizi?tab=repositories"><img width="25%" src="./profile/link3.svg" alt="All repositories"></a>
 
 <!-- automatic:start -->
 ## Featured projects

@@ -74,11 +74,12 @@ for(const suffix of ['','-dark']){
   const save=(n,v)=>writeFileSync('profile/'+n+suffix+'.svg',v)
   const text=(x,y,s,label,color=ink,weight=700,anchor='start')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-family="Arial,sans-serif" font-weight="'+weight+'" font-size="'+s+'" fill="'+color+'">'+esc(label)+'</text>'
   const art=template.slice(template.indexOf('>')+1,template.lastIndexOf('</svg>'))
-  const name=['Muhammad','Raffi Alfarizi'].map((n,i)=>'<text x="0" y="'+(177+i*112)+'" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="96" letter-spacing="-5" fill="'+accent+'">'+n+'</text>').join('')
+  const name=['Muhammad','Raffi Alfarizi'].map((n,i)=>'<text x="0" y="'+(161+i*100)+'" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="99" letter-spacing="-5" fill="'+accent+'">'+n+'</text>').join('')
   const spark=(x,y,r)=>'<path class="twinkle" fill="'+accent+'" transform="translate('+x+' '+y+') scale('+r+')" d="M0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Q-.08 -.08 0 -1"/>'
-  save('cover',svg(1200,440,coverCSS+art+spark(23,44,22)+spark(1140,54,32)+spark(1100,27,12)+
-    text(66,58,42,'WEB DEVELOPER',violet)+'<g class="rise">'+name+'</g>'+
-    text(5,365,44,'Informatics student',ink)+text(5,422,40,clip(location.split(',')[0],15)+'  /  '+repos.length+' repos',sub,400)))
+  save('cover',svg(1200,440,coverCSS+art+spark(22,42,22)+spark(1140,54,32)+spark(1100,27,12)+
+    '<text x="60" y="52" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="'+accent+'" letter-spacing="3">WEB DEVELOPER</text>'+'<g class="rise">'+name+'</g>'+
+    text(5,325,32,'Informatics Student',ink)+text(5,366,30,'Universitas Jenderal Soedirman',sub,400)+
+    text(5,410,26,clip(location,28)+'  ·  '+repos.length+' repos',violet)))
   tracks.forEach(({title,desc},i)=>{
     const label=clip(title,24)
     save('track'+i,svg(350,87,text(10,34,15,'0'+(i+1),violet)+
